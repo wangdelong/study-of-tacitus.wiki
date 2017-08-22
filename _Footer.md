@@ -1,1 +1,1 @@
-study of Tacitus trap
+Study of Tacitus trap by wangdelong @copyright
